@@ -1,0 +1,13 @@
+print("I am 14 years old")
+input()
+
+print("I like to play soccer")
+input()
+print("My name is Cameron")
+input()
+name = input("What is your name?")
+print(f"Hello{name} and welcome to CT8")
+sport = input("so, do you like to play any sports?")
+print(f"Oh cool. I think{sport} is a very cool sport!")
+tell_me_about_yourself = input("tell me about yourself")
+print(f"Oh wow I think that{tell_me_about_yourself} is really cool.")
